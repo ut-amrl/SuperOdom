@@ -1,5 +1,12 @@
 # SuperOdometry: Lightweight LiDAR-inertial Odometry and Mapping
 
+## Offline loop closure for saved trajectories
+
+The ROS2 Spot fork includes [superodom_sc_pgo](superodom_sc_pgo/README.md), an
+offline Scan Context / ICP / GTSAM backend. It consumes saved body poses and
+ego-frame XYZI scans, exports the corrected full trajectory and verified loop
+diagnostics, and builds against the existing SuperOdom container dependencies.
+The frontend's calibrated IMU and Spot gap recovery do not need to be replayed.
 
 
 

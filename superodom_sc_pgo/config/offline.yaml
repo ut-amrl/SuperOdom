@@ -1,0 +1,26 @@
+# Saved scans are ego-frame XYZI float32; poses and output refer to body.
+keyframe_distance_m: 2.0
+keyframe_angle_deg: 15.0
+keyframe_time_s: 5.0
+timestamp_tolerance_s: 0.05
+min_range_m: 2.0
+max_range_m: 40.0
+scan_voxel_m: 0.35
+loop_time_gap_s: 60.0
+loop_path_gap_m: 40.0
+ring_candidates: 15
+max_candidates: 3
+sc_distance_threshold: 0.20
+submap_neighbors: 2
+loop_spacing_m: 8.0
+icp_max_rmse_m: 0.28
+icp_min_overlap: 0.50
+icp_min_reverse_overlap: 0.35
+icp_inlier_distance_m: 0.60
+icp_min_non_ground_inliers: 200
+icp_max_translation_m: 12.0
+odom_translation_sigma_m: 0.15
+odom_rotation_sigma_rad: 0.02
+loop_translation_sigma_m: 0.15
+loop_rotation_sigma_rad: 0.02
+robust_huber_k: 2.0
